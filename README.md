@@ -1,5 +1,5 @@
 ### Gunjit Kumar Dhakar
-**Backend Software Engineer | IIT (BHU) '25**
+**Backend Ai Intern @Stapubox | IIT (BHU) '25**
 
 I build highly concurrent, fault-tolerant distributed systems. Backed by a rigorous algorithmic foundation (LeetCode Knight, 700+ problems solved), I specialize in optimizing system latency, managing memory overhead under heavy load, and bridging MERN architectures with scalable backend infrastructure.
 
